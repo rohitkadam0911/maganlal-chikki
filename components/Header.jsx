@@ -49,6 +49,7 @@ export default function Header() {
           height={scrolled ? 60 : 75}
           priority
           className="transition-all duration-300"
+          
         />
 
         {/* SEARCH + CATEGORY */}
